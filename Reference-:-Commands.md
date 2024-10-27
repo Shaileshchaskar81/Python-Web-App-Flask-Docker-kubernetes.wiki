@@ -3,6 +3,7 @@ Build Image --
 docker build -t flask-k8s-app:latest .
 
 Tag Build Image and Push Image --
+
 docker tag flask-k8s-app:latest atharvakhedekar/flask-k8s-app:latest
 docker push atharvakhedekar/flask-k8s-app:latest
 
